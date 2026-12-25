@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NOCTIS Security · Invisible Security, Absolute Clarity</title>
+<meta name="description" content="NOCTIS Security (sample website): elegant CCTV and home security for Malaysian homes and businesses. 4K day and full-colour night vision, AI person and vehicle detection, local encrypted storage.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&family=Inter:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0f19;--card:#111827;--glass:rgba(255,255,255,.03);--bd:rgba(255,255,255,.08);--ink:#e2e8f0;--mut:#94a3b8;--blue:#3b82f6;--white:#f8fafc;--green:#10b981}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 "Inter","Noto Sans SC",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Plus Jakarta Sans","Noto Sans SC",sans-serif;font-weight:600;letter-spacing:-.025em;line-height:1.08;margin:0;color:var(--white)}
+a{color:inherit;text-decoration:none}
+.w{max-width:1200px;margin:0 auto;padding-inline:clamp(18px,4vw,40px)}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:500;color:var(--mut)}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(16,185,129,.6);animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(16,185,129,.5)}70%{box-shadow:0 0 0 9px rgba(16,185,129,0)}100%{box-shadow:0 0 0 0 rgba(16,185,129,0)}}
+section{padding-block:clamp(72px,10vw,130px)}
+.sh{max-width:640px;margin-bottom:48px}
+.sh h2{font-size:clamp(32px,4.6vw,52px);margin:14px 0 14px}
+.sh p{color:var(--mut);margin:0;font-size:17px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 24px;border-radius:9999px;font:600 15px "Plus Jakarta Sans","Noto Sans SC",sans-serif;cursor:pointer;border:1px solid transparent;transition:transform .25s ease,box-shadow .25s ease,background .25s ease,border-color .25s ease}
+.btn .ar{transition:transform .25s ease}
+.btn.pri{background:var(--blue);color:#fff}
+.btn.pri:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(59,130,246,.35)}
+.btn:hover .ar{transform:translateX(4px)}
+.btn.ghost{background:transparent;color:var(--white);border-color:rgba(255,255,255,.2)}
+.btn.ghost:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.glass{background:var(--glass);border:1px solid var(--bd);border-radius:22px}
+.ph{position:relative;background:#141b2b center/cover no-repeat}
+.ph::after{content:"SAMPLE";position:absolute;right:12px;bottom:10px;font:500 10px "Inter";letter-spacing:.24em;color:#fff9;text-shadow:0 0 6px #000}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:30;background:rgba(11,15,25,.6);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--bd)}
+.nav .w{display:flex;align-items:center;gap:22px;min-height:68px}
+.logo{display:flex;align-items:center;gap:10px;font:700 17px "Plus Jakarta Sans";letter-spacing:.18em;color:var(--white)}
+.logo i{width:26px;height:26px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center}
+.logo i::after{content:"";width:9px;height:9px;border-radius:50%;background:var(--blue);box-shadow:0 0 10px var(--blue)}
+.nav nav{display:none;gap:26px;margin-left:auto;font-size:14px;color:var(--mut)}
+.nav nav a{transition:color .2s}.nav nav a:hover{color:var(--white)}
+@media(min-width:960px){.nav nav{display:flex}}
+.lang{display:flex;gap:2px;margin-left:auto;font-size:12px}
+@media(min-width:960px){.lang{margin-left:6px}}
+.lang button{background:none;border:0;color:var(--mut);font:500 12px "Inter";min-height:36px;padding:0 7px;border-radius:999px;cursor:pointer}
+.lang button[aria-pressed=true]{color:var(--white);background:rgba(255,255,255,.08)}
+.nav .btn{min-height:40px;padding:0 18px;font-size:14px;display:none}
+@media(min-width:620px){.nav .btn{display:inline-flex}}
+.strip{background:#0f1524;color:var(--mut);font-size:12px;text-align:center;padding:6px 12px;border-bottom:1px solid var(--bd)}
+</style>
+<div class="strip" data-t="strip">Sample website by Midzone Lifestyle · brand, prices and projects are samples</div>
+<header class="nav"><div class="w">
+  <a class="logo" href="#top"><i></i>NOCTIS</a>
+  <nav aria-label="Main"><a href="#systems" data-t="n1">Systems</a><a href="#night" data-t="n2">Night Vision</a><a href="#packages" data-t="n3">Packages</a><a href="#projects" data-t="n4">Projects</a></nav>
+  <div class="lang" role="group" aria-label="Language"><button data-l="en" aria-pressed="true">EN</button><button data-l="zh" aria-pressed="false">中文</button><button data-l="ms" aria-pressed="false">BM</button></div>
+  <a class="btn pri" href="#book"><span data-t="cta">Book Site Visit</span><span class="ar" aria-hidden="true">→</span></a>
+</div></header>
+
+<style>
+.hero{padding-block:clamp(48px,7vw,90px) clamp(60px,8vw,110px);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:60vw;height:60vw;background:radial-gradient(circle,rgba(59,130,246,.16),transparent 60%);pointer-events:none}
+.hero .w{display:grid;gap:44px;align-items:center;position:relative}
+@media(min-width:980px){.hero .w{grid-template-columns:5fr 7fr}}
+.hero h1{font-size:clamp(44px,6.4vw,78px);margin:18px 0 20px}
+.hero h1 span{color:var(--mut)}
+.hero p{color:var(--mut);font-size:18px;max-width:30em;margin:0 0 30px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.ticks{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:32px;font-size:14px;color:var(--mut)}
+.ticks span::before{content:"✓";color:var(--green);margin-right:8px}
+.cmp{position:relative;aspect-ratio:4/3;border-radius:24px;overflow:hidden;border:1px solid var(--bd);box-shadow:0 40px 80px -30px #000;user-select:none;touch-action:pan-y}
+.cmp .ph{position:absolute;inset:0}
+.cmp .day{background-image:url(img/hero-day.webp);background-color:#3a4358}
+.cmp .night{background-image:url(img/hero-night.webp);background-color:#0c1322;clip-path:inset(0 0 0 var(--x,50%))}
+.cmp .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:1px;background:#fff;transform:translateX(-.5px);pointer-events:none}
+.cmp .knob{position:absolute;top:50%;left:var(--x,50%);width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.5);display:grid;place-items:center;color:#fff;font-size:14px;pointer-events:none}
+.cmp .lb{position:absolute;top:14px;padding:5px 12px;border-radius:999px;font-size:12px;font-weight:500;background:rgba(11,15,25,.55);backdrop-filter:blur(8px);border:1px solid var(--bd)}
+.cmp .lb.l{left:14px}.cmp .lb.r{right:14px}
+.cmp .live{position:absolute;left:14px;bottom:14px;display:flex;align-items:center;gap:8px;font:500 12px "Inter";background:rgba(11,15,25,.55);backdrop-filter:blur(8px);border:1px solid var(--bd);padding:5px 12px;border-radius:999px}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
+.cmp .ph::after{bottom:14px;right:14px}
+</style>
+<section class="hero" id="top"><div class="w">
+  <div>
+    <span class="eyebrow"><i class="dot"></i><span data-t="h_k">Armed · Online · Recording locally</span></span>
+    <h1><span data-t="h1a">Invisible Security.</span><br><span style="color:var(--white)" data-t="h1b">Absolute Clarity.</span></h1>
+    <p data-t="h_p">Architect-grade CCTV for Malaysian homes and businesses. Discreet cameras, full-colour night vision, and AI that only alerts you when it matters.</p>
+    <div class="cta"><a class="btn pri" href="#book"><span data-t="cta">Book Site Visit</span><span class="ar" aria-hidden="true">→</span></a><a class="btn ghost" href="#packages" data-t="h_b2">View Packages</a></div>
+    <div class="ticks"><span data-t="t1">Free site survey</span><span data-t="t2">No monthly fees</span><span data-t="t3">2-year warranty</span></div>
+  </div>
+  <div class="cmp reveal" id="cmp">
+    <div class="ph day" role="img" aria-label="Matte black dome camera on a modern house facade in daylight"></div>
+    <div class="ph night" role="img" aria-label="The same facade at night in full-colour night vision"></div>
+    <span class="lb l" data-t="day">4K Daylight</span><span class="lb r" data-t="nite">Full-colour Night</span>
+    <span class="live"><i class="dot"></i>LIVE · CAM 01</span>
+    <div class="bar"></div><div class="knob" aria-hidden="true">⇆</div>
+    <input type="range" min="0" max="100" value="50" id="cmpr" aria-label="Drag to compare day and night vision">
+  </div>
+</div></section>
+
+<style>
+.trust{padding-block:26px;border-block:1px solid var(--bd)}
+.trust .w{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 30px;color:#64748b;font:600 14px "Plus Jakarta Sans";letter-spacing:.14em;text-transform:uppercase}
+.trust small{font:400 12px "Inter";letter-spacing:0;text-transform:none}
+</style>
+<div class="trust"><div class="w"><small data-t="tr">Built on open standards</small><span>ONVIF</span><span>H.265+</span><span>IP67</span><span>AES-256</span><span>PoE</span><span>PDPA-aware</span></div></div>
+
+<style>
+.bento{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.bento{grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto auto}.b-ai{grid-column:span 2;grid-row:span 2}}
+.bc{position:relative;overflow:hidden;padding:26px;display:flex;flex-direction:column;gap:10px;--mx:50%;--my:50%}
+.bc::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:radial-gradient(300px circle at var(--mx) var(--my),rgba(59,130,246,.55),transparent 60%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .3s}
+.bc::after{content:"";position:absolute;inset:0;background:radial-gradient(400px circle at var(--mx) var(--my),rgba(59,130,246,.06),transparent 60%);opacity:0;transition:opacity .3s;pointer-events:none}
+.bc:hover::before,.bc:hover::after{opacity:1}
+.bc h3{font-size:21px}
+.bc p{margin:0;color:var(--mut);font-size:15px}
+.bc .k{font-size:12px;color:var(--blue);font-weight:500;letter-spacing:.08em;text-transform:uppercase}
+.aiv{position:relative;margin-top:14px;border-radius:16px;overflow:hidden;aspect-ratio:16/10;flex:1}
+.aiv .ph{position:absolute;inset:0;background-image:url(img/ai-detect.webp);background-color:#1a2335;transition:transform .4s ease}
+.bc:hover .aiv .ph{transform:scale(1.04)}
+.box{position:absolute;border:1.5px solid var(--c,#10b981);border-radius:6px;animation:scan 4s ease-in-out infinite}
+.box b{position:absolute;top:-24px;left:-1.5px;background:var(--c,#10b981);color:#04130d;font:600 11px "Inter";padding:3px 7px;border-radius:5px 5px 5px 0;white-space:nowrap}
+@keyframes scan{0%,100%{opacity:.95}50%{opacity:.55}}
+.big{font:600 56px/1 "Plus Jakarta Sans";color:var(--white);letter-spacing:-.04em;margin-top:auto}
+.phone{margin:6px auto 0;width:150px;aspect-ratio:9/18.5;border-radius:26px;border:6px solid #1f2937;background:#0b0f19;box-shadow:0 20px 40px -10px #000;padding:10px 8px;display:grid;gap:6px;align-content:start;transition:transform .4s ease}
+.bc:hover .phone{transform:translateY(-6px) rotate(-2deg)}
+.phone div{height:46px;border-radius:8px;background:linear-gradient(135deg,#1e293b,#0f172a);position:relative}
+.phone div::after{content:"";position:absolute;left:6px;top:6px;width:5px;height:5px;border-radius:50%;background:var(--green)}
+.phone span{font:500 9px "Inter";color:var(--mut)}
+.lock{width:54px;height:54px;border-radius:16px;border:1px solid var(--bd);display:grid;place-items:center;font-size:24px;background:rgba(59,130,246,.08);margin-bottom:6px}
+</style>
+<section id="systems"><div class="w">
+  <div class="sh reveal"><span class="eyebrow" data-t="s_k">Systems</span><h2 data-t="s_h">Protection you'll barely notice.</h2><p data-t="s_p">Every system is designed around your architecture first, then tuned so you only hear about what matters.</p></div>
+  <div class="bento">
+    <article class="glass bc b-ai reveal"><span class="k" data-t="b1k">AI recognition</span><h3 data-t="b1h">Knows a person from a passing cat.</h3><p data-t="b1p">On-camera AI separates people and vehicles from leaves, rain and pets, so false alarms drop and real ones arrive in seconds.</p>
+      <div class="aiv"><div class="ph" role="img" aria-label="Driveway camera view with a person and a car detected"></div>
+        <div class="box" style="left:18%;top:30%;width:16%;height:56%"><b data-t="bx1">Person · 98%</b></div>
+        <div class="box" style="--c:#3b82f6;left:48%;top:46%;width:40%;height:36%"><b data-t="bx2">Vehicle · 96%</b></div></div></article>
+    <article class="glass bc reveal"><span class="k" data-t="b2k">Weatherproof</span><h3 data-t="b2h">Built for monsoon season.</h3><p data-t="b2p">Sealed against dust and heavy rain, rated for 35°C humidity, year after year.</p><div class="big">IP67</div></article>
+    <article class="glass bc reveal"><span class="k" data-t="b3k">Mobile app</span><h3 data-t="b3h">Your home, in your pocket.</h3><div class="phone" aria-hidden="true"><span>Living · Gate · Porch</span><div></div><div></div><div></div></div></article>
+    <article class="glass bc reveal"><div class="lock" aria-hidden="true">🔒</div><span class="k" data-t="b4k">Local encrypted storage</span><h3 data-t="b4h">Your footage stays yours.</h3><p data-t="b4p">Recorded on an encrypted recorder at home. No forced cloud plan, no monthly fees.</p></article>
+  </div>
+</div></section>
+
+<style>
+#night{background:linear-gradient(180deg,var(--bg),#0a0d16)}
+.nv{display:grid;gap:40px;align-items:center}
+@media(min-width:900px){.nv{grid-template-columns:1fr 1fr}}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.stat{padding:22px}
+.stat b{display:block;font:600 40px/1 "Plus Jakarta Sans";color:var(--white);letter-spacing:-.03em;margin-bottom:8px}
+.stat span{color:var(--mut);font-size:14px}
+</style>
+<section id="night"><div class="w nv">
+  <div class="sh reveal" style="margin:0"><span class="eyebrow" data-t="nv_k">Night Vision</span><h2 data-t="nv_h">Midnight, in full colour.</h2><p data-t="nv_p">Starlight sensors and soft warm-light assist keep faces, clothing colours and number plates readable after dark, without harsh floodlights that bother your neighbours.</p></div>
+  <div class="stats">
+    <div class="glass stat reveal"><b>0.0005</b><span data-t="st1">lux low-light sensitivity</span></div>
+    <div class="glass stat reveal"><b>40 m</b><span data-t="st2">night range</span></div>
+    <div class="glass stat reveal"><b>4K</b><span data-t="st3">8 MP clarity, day and night</span></div>
+    <div class="glass stat reveal"><b>30 days</b><span data-t="st4">local recording on 4 TB</span></div>
+  </div>
+</div></section>
+
+<style>
+.cams{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+.cam{padding:14px 14px 22px;--mx:50%;--my:50%}
+.cam .im{border-radius:16px;overflow:hidden;aspect-ratio:4/3}
+.cam .ph{width:100%;height:100%;transition:transform .4s ease}
+.cam:hover .ph{transform:scale(1.04)}
+.cam h3{font-size:20px;margin:18px 8px 6px}
+.cam p{color:var(--mut);margin:0 8px 14px;font-size:15px}
+.cam ul{list-style:none;margin:0 8px;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.cam li{font-size:12px;border:1px solid var(--bd);border-radius:999px;padding:4px 10px;color:var(--ink)}
+</style>
+<section style="padding-top:0"><div class="w">
+  <div class="sh reveal"><span class="eyebrow" data-t="c_k">Cameras</span><h2 data-t="c_h">Three cameras. Every corner.</h2></div>
+  <div class="cams">
+    <article class="glass bc cam reveal"><div class="im"><div class="ph" role="img" aria-label="Matte black dome camera" style="background-image:url(img/cam-dome.webp)"></div></div><h3>Dome 4K</h3><p data-t="c1">Low-profile ceiling camera for porches, car parks and indoor spaces.</p><ul><li>8 MP</li><li>IP67</li><li data-t="ai">AI detection</li><li data-t="mic">2-way audio</li></ul></article>
+    <article class="glass bc cam reveal"><div class="im"><div class="ph" role="img" aria-label="Slim bullet camera" style="background-image:url(img/cam-bullet.webp)"></div></div><h3>Bullet ColorVu</h3><p data-t="c2">Long-range wall camera for gates, driveways and perimeter walls.</p><ul><li>8 MP</li><li>40 m</li><li data-t="col">Colour night</li><li>LPR</li></ul></article>
+    <article class="glass bc cam reveal"><div class="im"><div class="ph" role="img" aria-label="Pan tilt zoom camera" style="background-image:url(img/cam-ptz.webp)"></div></div><h3>PTZ Sentinel</h3><p data-t="c3">Pan, tilt and 25× zoom with auto-tracking for large compounds.</p><ul><li>25× zoom</li><li data-t="trk">Auto-track</li><li>IP67</li><li>360°</li></ul></article>
+  </div>
+</div></section>
+
+<style>
+.tog{display:inline-flex;padding:4px;border-radius:999px;border:1px solid var(--bd);background:var(--glass);margin-bottom:36px}
+.tog button{border:0;background:none;color:var(--mut);font:600 14px "Plus Jakarta Sans","Noto Sans SC";min-height:40px;padding:0 20px;border-radius:999px;cursor:pointer;transition:background .25s,color .25s}
+.tog button[aria-pressed=true]{background:var(--white);color:#0b0f19}
+.pk{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr))}
+.p{padding:30px;display:flex;flex-direction:column;gap:12px}
+.p.hi{border-color:rgba(59,130,246,.5);background:linear-gradient(180deg,rgba(59,130,246,.09),rgba(255,255,255,.02))}
+.p{position:relative}.p .tag{position:absolute;top:24px;right:24px;font-size:12px;font-weight:500;color:var(--blue);border:1px solid rgba(59,130,246,.4);border-radius:999px;padding:3px 10px}
+.p h3{font-size:22px}
+.p .pr{font:600 44px/1 "Plus Jakarta Sans";color:var(--white);letter-spacing:-.03em;transition:opacity .2s}
+.p .pr small{font:400 14px "Inter";color:var(--mut);letter-spacing:0}
+.p .cov{color:var(--mut);font-size:14px}
+.p ul{list-style:none;padding:0;margin:6px 0 10px;display:grid;gap:9px;font-size:15px}
+.p li::before{content:"✓";color:var(--green);margin-right:10px}
+.p .btn{margin-top:auto}
+</style>
+<section id="packages"><div class="w">
+  <div class="sh reveal"><span class="eyebrow" data-t="p_k">Packages</span><h2 data-t="p_h">Clear prices. Fully installed.</h2><p data-t="p_p">Every package includes site survey, cabling, recorder, app setup and a 2-year warranty.</p></div>
+  <div class="tog" role="group" aria-label="Number of cameras"><button data-c="4" aria-pressed="true" data-t="c4">4 cameras</button><button data-c="8" aria-pressed="false" data-t="c8">8 cameras</button></div>
+  <div class="pk" id="pk"></div>
+  <p style="color:#64748b;font-size:13px;margin-top:22px" data-t="p_note">Sample prices in RM, fully installed in Klang Valley. Final quote after a free site visit.</p>
+</div></section>
+
+<style>
+.prj{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr))}
+.pj{overflow:hidden;--mx:50%;--my:50%}
+.pj .ph{aspect-ratio:4/3;transition:transform .4s ease}
+.pj:hover .ph{transform:scale(1.04)}
+.pj div.t{padding:18px 22px 22px}
+.pj h3{font-size:19px;margin-bottom:4px}
+.pj p{margin:0;color:var(--mut);font-size:14px}
+</style>
+<section id="projects" style="padding-top:0"><div class="w">
+  <div class="sh reveal"><span class="eyebrow" data-t="pr_k">Projects</span><h2 data-t="pr_h">Installed, and almost invisible.</h2><p data-t="pr_p">Sample projects to show how the systems blend into different spaces.</p></div>
+  <div class="prj">
+    <article class="glass bc pj reveal" style="padding:0"><div style="overflow:hidden"><div class="ph" role="img" aria-label="Modern bungalow with discreet cameras" style="background-image:url(img/proj-bungalow.webp)"></div></div><div class="t"><h3 data-t="j1h">Bungalow · Damansara Heights</h3><p data-t="j1p">8 cameras, gate LPR, app alerts for the family. (Sample)</p></div></article>
+    <article class="glass bc pj reveal" style="padding:0"><div style="overflow:hidden"><div class="ph" role="img" aria-label="Café interior with a ceiling dome camera" style="background-image:url(img/proj-cafe.webp)"></div></div><div class="t"><h3 data-t="j2h">Café · Bangsar</h3><p data-t="j2p">4 domes covering counter, seating and back door. (Sample)</p></div></article>
+    <article class="glass bc pj reveal" style="padding:0"><div style="overflow:hidden"><div class="ph" role="img" aria-label="Warehouse loading bay with PTZ camera" style="background-image:url(img/proj-warehouse.webp)"></div></div><div class="t"><h3 data-t="j3h">Warehouse · Shah Alam</h3><p data-t="j3p">16 cameras, PTZ for the loading bay, 60-day storage. (Sample)</p></div></article>
+  </div>
+</div></section>
+
+<style>
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));counter-reset:s}
+.steps li{padding:24px;counter-increment:s}
+.steps li::before{content:"0" counter(s);display:block;font:600 14px "Plus Jakarta Sans";color:var(--blue);margin-bottom:14px}
+.steps h3{font-size:18px;margin-bottom:6px}
+.steps p{margin:0;color:var(--mut);font-size:15px}
+</style>
+<section style="padding-top:0"><div class="w">
+  <div class="sh reveal"><span class="eyebrow" data-t="h2k">How it works</span><h2 data-t="h2h">From visit to peace of mind in a week.</h2></div>
+  <ol class="steps">
+    <li class="glass reveal"><h3 data-t="s1h">Free site visit</h3><p data-t="s1p">A specialist walks your property and maps blind spots.</p></li>
+    <li class="glass reveal"><h3 data-t="s2h">Design & quote</h3><p data-t="s2p">Camera plan and a fixed quote within 24 hours.</p></li>
+    <li class="glass reveal"><h3 data-t="s3h">One-day install</h3><p data-t="s3p">Concealed cabling, tidy finish, app set up on your phone.</p></li>
+    <li class="glass reveal"><h3 data-t="s4h">Aftercare</h3><p data-t="s4p">2-year warranty and yearly health check.</p></li>
+  </ol>
+</div></section>
+
+<style>
+#book .w{display:grid;gap:40px}
+@media(min-width:900px){#book .w{grid-template-columns:5fr 7fr;align-items:start}}
+#book h2{font-size:clamp(34px,4.6vw,52px);margin:14px 0}
+#book p{color:var(--mut)}
+form{padding:clamp(22px,3vw,34px);display:grid;gap:16px}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(200px,100%),1fr));gap:16px}
+label{display:grid;gap:6px;font-size:13px;color:var(--mut)}
+input,select,textarea{font:400 16px "Inter","Noto Sans SC",sans-serif;color:var(--white);background:rgba(255,255,255,.04);border:1px solid var(--bd);border-radius:12px;padding:12px 14px;min-height:48px;transition:border-color .2s,background .2s}
+select option{color:#0b0f19}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--blue);background:rgba(59,130,246,.06)}
+.ok{display:none;color:var(--green);font-size:14px}
+</style>
+<section id="book"><div class="w">
+  <div class="reveal"><span class="eyebrow"><i class="dot"></i><span data-t="bk_k">Specialists available today</span></span><h2 data-t="bk_h">Book a free site visit.</h2><p data-t="bk_p">Tell us about your property. Your details open in WhatsApp; nothing is stored on this sample site.</p><p>WhatsApp · <a class="wa" href="#" target="_blank" rel="noopener" style="color:var(--white)">+60 11-3750 0551</a></p></div>
+  <form class="glass reveal" id="bf">
+    <div class="g2">
+      <label><span data-t="f1">Name</span><input id="fn" required autocomplete="name"></label>
+      <label><span data-t="f2">Phone</span><input id="fp" required inputmode="tel" autocomplete="tel"></label>
+      <label><span data-t="f3">Property type</span><select id="ft"><option data-t="o1">Landed house</option><option data-t="o2">Condo / apartment</option><option data-t="o3">Shop / office</option><option data-t="o4">Factory / warehouse</option></select></label>
+      <label><span data-t="f4">Area</span><input id="fa" placeholder="e.g. Cheras, Petaling Jaya" autocomplete="address-level2"></label>
+      <label><span data-t="f5">Preferred date</span><input id="fd" type="date"></label>
+      <label><span data-t="f6">Package</span><select id="fk"><option>Home Essential</option><option>Smart Villa</option><option>Commercial Pro</option><option data-t="o5">Not sure yet</option></select></label>
+    </div>
+    <button class="btn pri" style="justify-self:start"><span data-t="fb">Send to a specialist</span><span class="ar" aria-hidden="true">→</span></button>
+    <p class="ok" id="ok" data-t="ok">WhatsApp is opening. A specialist will confirm your visit.</p>
+  </form>
+</div></section>
+
+<style>
+footer{border-top:1px solid var(--bd);padding-block:34px;color:#64748b;font-size:13px}
+footer .w{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center}
+</style>
+<footer><div class="w">
+  <a class="logo" href="#top"><i></i>NOCTIS</a>
+  <span data-t="ft">Sample website · NOCTIS Security is an imaginary brand; prices, projects and specs are samples.</span>
+  <span>Website by <a href="https://midzone.lifestyle" style="color:var(--ink)">Midzone Lifestyle</a></span>
+</div></footer>
+
+<style>
+.fab{position:fixed;right:18px;bottom:18px;z-index:40;display:flex;align-items:center;height:56px;min-width:56px;border-radius:999px;background:rgba(17,24,39,.85);backdrop-filter:blur(12px);border:1px solid var(--bd);color:var(--white);box-shadow:0 12px 30px -8px #000;overflow:hidden;transition:padding .35s ease,box-shadow .3s}
+.fab i{flex:none;width:44px;height:44px;margin:5px;border-radius:50%;background:#25d366;display:grid;place-items:center}
+.fab svg{width:22px;height:22px;fill:#fff}
+.fab span{max-width:0;overflow:hidden;white-space:nowrap;font:600 14px "Plus Jakarta Sans","Noto Sans SC";transition:max-width .4s ease,padding .4s ease}
+.fab:hover span,.fab:focus-visible span{max-width:280px;padding-right:20px}
+.fab:hover{box-shadow:0 12px 30px -6px rgba(37,211,102,.35)}
+</style>
+<a class="fab wa" href="#" target="_blank" rel="noopener" aria-label="Chat with a security specialist on WhatsApp">
+  <i><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.5 1.1 2.9 1.2 3.1 2.1 3.2 5.1 4.5c1.9.8 2.6.9 3.6.7.6-.1 1.9-.8 2.1-1.5s.3-1.4.2-1.5-.2-.2-.5-.3z"/></svg></i>
+  <span data-t="fab">Chat with a Security Specialist</span>
+</a>
+
+<script>
+{
+const WA = '601137500551';
+const PK = [
+  {id:'home', name:'Home Essential', p:{4:1899, 8:3299}, cov:{4:'~2,500', 8:'~4,500'}, f:['f_a','f_b','f_c']},
+  {id:'villa', name:'Smart Villa', hi:true, p:{4:3499, 8:5999}, cov:{4:'~4,000', 8:'~8,000'}, f:['f_d','f_e','f_f','f_g']},
+  {id:'pro', name:'Commercial Pro', p:{4:5999, 8:9999}, cov:{4:'~6,000', 8:'~15,000'}, f:['f_h','f_i','f_j','f_k']}
+];
+const PT = {
+  en:{f_a:'4K dome & bullet cameras',f_b:'2 TB encrypted recorder',f_c:'Mobile app & alerts',f_d:'Full-colour night cameras',f_e:'AI person & vehicle detection',f_f:'4 TB recorder · 30 days',f_g:'Gate number-plate camera',f_h:'PTZ auto-tracking camera',f_i:'8 TB recorder · 60 days',f_j:'Multi-user access & logs',f_k:'Priority on-site support',pop:'Most popular',cov:'Covers',sq:'sq ft',sel:'Choose',inst:'installed'},
+  zh:{f_a:'4K 半球与枪型摄像头',f_b:'2 TB 加密录像机',f_c:'手机 App 与提醒',f_d:'全彩夜视摄像头',f_e:'AI 人形与车辆识别',f_f:'4 TB 录像机 · 30 天',f_g:'大门车牌摄像头',f_h:'PTZ 自动追踪摄像头',f_i:'8 TB 录像机 · 60 天',f_j:'多用户权限与记录',f_k:'优先上门支援',pop:'最受欢迎',cov:'覆盖',sq:'平方英尺',sel:'选择',inst:'含安装'},
+  ms:{f_a:'Kamera dome & bullet 4K',f_b:'Perakam disulitkan 2 TB',f_c:'Aplikasi mudah alih & amaran',f_d:'Kamera malam penuh warna',f_e:'Pengesanan AI manusia & kenderaan',f_f:'Perakam 4 TB · 30 hari',f_g:'Kamera nombor plat pagar',f_h:'Kamera PTZ jejak automatik',f_i:'Perakam 8 TB · 60 hari',f_j:'Akses berbilang pengguna & log',f_k:'Sokongan di tapak keutamaan',pop:'Paling popular',cov:'Liputan',sq:'kaki persegi',sel:'Pilih',inst:'dipasang'}
+};
+const T = {
+zh:{strip:'Midzone Lifestyle 示范网站 · 品牌、价格与案例皆为样本',n1:'系统',n2:'夜视',n3:'配套',n4:'案例',cta:'预约上门勘察',h_k:'已布防 · 在线 · 本地录像中',h1a:'隐形安防。',h1b:'绝对清晰。',h_p:'为马来西亚住家与商业空间打造的建筑级监控系统。低调的摄像头、全彩夜视，AI 只在真正重要时提醒你。',h_b2:'查看配套',t1:'免费上门勘察',t2:'无月费',t3:'2 年保修',day:'4K 白天',nite:'全彩夜视',tr:'采用开放标准',s_k:'系统',s_h:'几乎察觉不到的保护。',s_p:'每套系统先配合你的建筑设计，再细调到只提醒真正重要的事。',b1k:'AI 识别',b1h:'分得清是人，还是路过的猫。',b1p:'摄像头内置 AI，把人与车辆从树叶、雨水与宠物中区分出来，误报大减，真正的警报几秒内送达。',bx1:'人形 · 98%',bx2:'车辆 · 96%',b2k:'防水防尘',b2h:'为雨季而生。',b2p:'防尘防暴雨，能承受 35°C 高湿度，年复一年。',b3k:'手机 App',b3h:'家，就在口袋里。',b4k:'本地加密储存',b4h:'录像只属于你。',b4p:'录像保存在家中的加密录像机，不强制云端，没有月费。',nv_k:'夜视',nv_h:'午夜，也是全彩。',nv_p:'星光级感光元件与柔和暖光补光，让入夜后的脸孔、衣服颜色与车牌依然清楚，不用刺眼的探照灯打扰邻居。',st1:'lux 低照度感光',st2:'夜视距离',st3:'800 万像素，日夜清晰',st4:'4 TB 本地录像',c_k:'摄像头',c_h:'三款摄像头，覆盖每个角落。',c1:'低调的天花摄像头，适合门廊、停车场与室内。',c2:'远距离墙装摄像头，适合大门、车道与围墙。',c3:'水平、俯仰与 25 倍变焦，自动追踪，适合大型场地。',ai:'AI 识别',mic:'双向通话',col:'全彩夜视',trk:'自动追踪',p_k:'配套',p_h:'价格清楚，全包安装。',p_p:'每个配套都包括上门勘察、布线、录像机、App 设置与 2 年保修。',c4:'4 个摄像头',c8:'8 个摄像头',p_note:'示范价格（RM），巴生谷全包安装。免费上门勘察后提供最终报价。',pr_k:'案例',pr_h:'已安装，几乎看不见。',pr_p:'示范案例，展示系统如何融入不同空间。',j1h:'独立洋房 · 白沙罗高原',j1p:'8 个摄像头、大门车牌识别、家人手机提醒。（示范）',j2h:'咖啡馆 · 孟沙',j2p:'4 个半球摄像头覆盖柜台、座位与后门。（示范）',j3h:'仓库 · 莎阿南',j3p:'16 个摄像头、装卸区 PTZ、60 天储存。（示范）',h2k:'流程',h2h:'从勘察到安心，只要一个星期。',s1h:'免费上门勘察',s1p:'专员实地走一圈，找出盲点。',s2h:'设计与报价',s2p:'24 小时内提供摄像头规划与固定报价。',s3h:'一天完成安装',s3p:'隐藏式布线，收尾整齐，App 直接设置在你的手机。',s4h:'售后服务',s4p:'2 年保修与每年系统检查。',bk_k:'今天有专员可安排',bk_h:'预约免费上门勘察。',bk_p:'告诉我们你的物业情况。资料会在 WhatsApp 打开，本示范网站不储存任何资料。',f1:'姓名',f2:'电话',f3:'物业类型',f4:'地区',f5:'希望日期',f6:'配套',o1:'有地住宅',o2:'公寓',o3:'店屋 / 办公室',o4:'工厂 / 仓库',o5:'还未决定',fb:'发送给专员',ok:'正在打开 WhatsApp，专员会确认你的预约。',ft:'示范网站 · NOCTIS Security 为虚构品牌；价格、案例与规格均为样本。',fab:'与安防专员聊天'},
+ms:{strip:'Laman contoh oleh Midzone Lifestyle · jenama, harga dan projek ialah contoh',n1:'Sistem',n2:'Penglihatan Malam',n3:'Pakej',n4:'Projek',cta:'Tempah Lawatan Tapak',h_k:'Aktif · Dalam talian · Merakam secara setempat',h1a:'Keselamatan Tak Kelihatan.',h1b:'Kejelasan Mutlak.',h_p:'CCTV gred arkitek untuk rumah dan perniagaan di Malaysia. Kamera yang halus, penglihatan malam penuh warna, dan AI yang hanya memberi amaran bila perlu.',h_b2:'Lihat Pakej',t1:'Tinjauan tapak percuma',t2:'Tiada yuran bulanan',t3:'Waranti 2 tahun',day:'Siang 4K',nite:'Malam penuh warna',tr:'Dibina atas standard terbuka',s_k:'Sistem',s_h:'Perlindungan yang hampir tak terasa.',s_p:'Setiap sistem direka mengikut seni bina anda dahulu, kemudian ditala supaya anda hanya dimaklumkan tentang perkara penting.',b1k:'Pengecaman AI',b1h:'Tahu beza manusia dengan kucing lalu.',b1p:'AI dalam kamera membezakan manusia dan kenderaan daripada daun, hujan dan haiwan peliharaan, jadi amaran palsu berkurang dan amaran sebenar tiba dalam saat.',bx1:'Manusia · 98%',bx2:'Kenderaan · 96%',b2k:'Kalis cuaca',b2h:'Dibina untuk musim tengkujuh.',b2p:'Kalis habuk dan hujan lebat, tahan kelembapan 35°C, tahun demi tahun.',b3k:'Aplikasi mudah alih',b3h:'Rumah anda, dalam poket.',b4k:'Storan setempat disulitkan',b4h:'Rakaman anda kekal milik anda.',b4p:'Dirakam pada perakam disulitkan di rumah. Tiada pelan awan wajib, tiada yuran bulanan.',nv_k:'Penglihatan Malam',nv_h:'Tengah malam, penuh warna.',nv_p:'Sensor starlight dan lampu bantuan hangat yang lembut memastikan wajah, warna pakaian dan nombor plat jelas selepas gelap, tanpa lampu limpah yang mengganggu jiran.',st1:'lux kepekaan cahaya rendah',st2:'jarak malam',st3:'Kejelasan 8 MP, siang dan malam',st4:'rakaman setempat 4 TB',c_k:'Kamera',c_h:'Tiga kamera. Setiap sudut.',c1:'Kamera siling rendah untuk anjung, tempat letak kereta dan dalaman.',c2:'Kamera dinding jarak jauh untuk pagar, laluan kereta dan tembok.',c3:'Pan, tilt dan zum 25× dengan jejak automatik untuk kawasan besar.',ai:'Pengesanan AI',mic:'Audio 2 hala',col:'Malam berwarna',trk:'Jejak automatik',p_k:'Pakej',p_h:'Harga jelas. Siap dipasang.',p_p:'Setiap pakej termasuk tinjauan tapak, pendawaian, perakam, persediaan aplikasi dan waranti 2 tahun.',c4:'4 kamera',c8:'8 kamera',p_note:'Harga contoh dalam RM, siap dipasang di Lembah Klang. Sebut harga akhir selepas lawatan tapak percuma.',pr_k:'Projek',pr_h:'Dipasang, dan hampir tak kelihatan.',pr_p:'Projek contoh untuk menunjukkan bagaimana sistem menyatu dalam ruang berbeza.',j1h:'Banglo · Bukit Damansara',j1p:'8 kamera, LPR pagar, amaran aplikasi untuk keluarga. (Contoh)',j2h:'Kafe · Bangsar',j2p:'4 dome meliputi kaunter, tempat duduk dan pintu belakang. (Contoh)',j3h:'Gudang · Shah Alam',j3p:'16 kamera, PTZ untuk kawasan muat turun, storan 60 hari. (Contoh)',h2k:'Cara ia berfungsi',h2h:'Dari lawatan ke ketenangan dalam seminggu.',s1h:'Lawatan tapak percuma',s1p:'Pakar meninjau premis anda dan memetakan titik buta.',s2h:'Reka bentuk & sebut harga',s2p:'Pelan kamera dan sebut harga tetap dalam 24 jam.',s3h:'Pemasangan sehari',s3p:'Pendawaian tersembunyi, kemasan kemas, aplikasi dipasang di telefon anda.',s4h:'Penjagaan selepas jualan',s4p:'Waranti 2 tahun dan pemeriksaan tahunan.',bk_k:'Pakar tersedia hari ini',bk_h:'Tempah lawatan tapak percuma.',bk_p:'Beritahu kami tentang premis anda. Butiran anda dibuka di WhatsApp; tiada apa disimpan di laman contoh ini.',f1:'Nama',f2:'Telefon',f3:'Jenis premis',f4:'Kawasan',f5:'Tarikh pilihan',f6:'Pakej',o1:'Rumah landed',o2:'Kondo / pangsapuri',o3:'Kedai / pejabat',o4:'Kilang / gudang',o5:'Belum pasti',fb:'Hantar kepada pakar',ok:'WhatsApp sedang dibuka. Pakar akan mengesahkan lawatan anda.',ft:'Laman contoh · NOCTIS Security ialah jenama rekaan; harga, projek dan spesifikasi ialah contoh.',fab:'Chat dengan Pakar Keselamatan'}
+};
+const en = {}; document.querySelectorAll('[data-t]').forEach(e => en[e.dataset.t] = e.textContent); T.en = en;
+let lang = 'en', cams = 4;
+try { lang = localStorage.getItem('nx-lang') || 'en'; } catch {}
+const $ = id => document.getElementById(id);
+const wa = t => 'https://wa.me/' + WA + '?text=' + encodeURIComponent(t);
+const rm = n => 'RM ' + n.toLocaleString('en-MY');
+function drawPk() {
+  const L = PT[lang];
+  $('pk').innerHTML = PK.map(k => `<article class="glass bc p ${k.hi ? 'hi' : ''}">${k.hi ? `<span class="tag">${L.pop}</span>` : ''}<h3>${k.name}</h3>
+    <div class="pr">${rm(k.p[cams])} <small>${L.inst}</small></div><div class="cov">${L.cov} ${k.cov[cams]} ${L.sq} · ${T[lang]['c' + cams] || en['c' + cams]}</div>
+    <ul>${k.f.map(f => `<li>${L[f]}</li>`).join('')}</ul>
+    <a class="btn ${k.hi ? 'pri' : 'ghost'} wa" data-k="${k.name}" href="#" target="_blank" rel="noopener"><span>${L.sel} ${k.name}</span><span class="ar" aria-hidden="true">→</span></a></article>`).join('');
+  bindSpot(); setWa();
+}
+function setWa() {
+  const hi = {en:'Hi NOCTIS, I would like to know more about your CCTV systems (sample site).', zh:'您好 NOCTIS，我想了解你们的监控系统（示范网站）。', ms:'Hai NOCTIS, saya ingin tahu tentang sistem CCTV anda (laman contoh).'}[lang];
+  document.querySelectorAll('a.wa').forEach(a => a.href = wa(a.dataset.k ? `${hi}\nPackage: ${a.dataset.k} (${cams} cameras)` : hi));
+}
+function setLang(l) {
+  lang = T[l] ? l : 'en';
+  document.documentElement.lang = {en:'en', zh:'zh-Hans', ms:'ms'}[lang];
+  document.querySelectorAll('[data-t]').forEach(e => { const v = T[lang][e.dataset.t]; if (v) e.textContent = v; });
+  document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', b.dataset.l === lang));
+  drawPk();
+  try { localStorage.setItem('nx-lang', lang); } catch {}
+}
+document.querySelector('.lang').addEventListener('click', e => { const b = e.target.closest('button'); if (b) setLang(b.dataset.l); });
+document.querySelector('.tog').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; cams = +b.dataset.c; document.querySelectorAll('.tog button').forEach(x => x.setAttribute('aria-pressed', x === b)); drawPk(); });
+// day/night slider
+const cmp = $('cmp'), r = $('cmpr');
+const setX = v => cmp.style.setProperty('--x', v + '%');
+r.addEventListener('input', () => setX(r.value));
+// cursor spotlight
+function bindSpot() { document.querySelectorAll('.bc').forEach(c => { if (c.dataset.sp) return; c.dataset.sp = 1; c.addEventListener('pointermove', e => { const b = c.getBoundingClientRect(); c.style.setProperty('--mx', (e.clientX - b.left) + 'px'); c.style.setProperty('--my', (e.clientY - b.top) + 'px'); }); }); }
+// reveal
+const io = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { x.target.classList.add('in'); io.unobserve(x.target); } }), {threshold:.12});
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+$('bf').addEventListener('submit', e => {
+  e.preventDefault();
+  const v = id => $(id).value, L = T[lang];
+  const msg = `NOCTIS site visit (sample)\n${L.f1}: ${v('fn')}\n${L.f2}: ${v('fp')}\n${L.f3}: ${v('ft')}\n${L.f4}: ${v('fa')}\n${L.f5}: ${v('fd')}\n${L.f6}: ${v('fk')}`;
+  $('ok').style.display = 'block'; window.open(wa(msg), '_blank', 'noopener');
+});
+setLang(lang);
+}
+</script>
+</body>
+</html>
